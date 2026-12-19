@@ -1,0 +1,8 @@
+{
+  "appId": "com.nisha.kolkata142",
+  "appName": "142 NISHA_KOLKATA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
